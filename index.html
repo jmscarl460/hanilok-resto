@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hanilok (한일옥) | Authentic Gunsan Beef Radish Soup</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-kr">한일옥</span>
+        <span class="brand-en">HANILOK</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#details">Details</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="eyebrow">Gunsan, Jeonbuk State &middot; Est. Tradition</p>
+      <h1>Authentic Hanwoo<br />Beef Radish Soup</h1>
+      <p class="hero-sub">
+        A clear, comforting broth simmered to perfection in a historic 1937 house directly across from Chowon Photo Studio (<em>Christmas in August</em>).
+      </p>
+      <div class="hero-meta">
+        <span>&#9733; 4.0 (3,476 Reviews)</span>
+        <span>&#8226;</span>
+        <span>₩10,000–20,000 / person</span>
+        <span>&#8226;</span>
+        <span>Open Daily 6:00 AM – 9:30 PM</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+        <a href="tel:+82634465491" class="btn btn-outline">Call +82 63-446-5491</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-text">
+        <p class="section-tag">About Hanilok</p>
+        <h2>A Taste of Home in Historic Gunsan</h2>
+        <p>
+          Loved by both Gunsan locals and travelers, Hanilok specializes in traditional Korean home-style soups led by our signature <strong>Hanwoo Beef Radish Soup</strong>—a clean, refreshing, non-spicy broth with complimentary refills.
+        </p>
+        <p>
+          While you wait during busy weekends, relax in our air-conditioned 2nd-floor lounge filled with nostalgic antiques, or step right outside to visit the iconic <strong>Chowon Photo Studio</strong>.
+        </p>
+      </div>
+      <div class="highlights-card">
+        <h3>House Highlights</h3>
+        <ul>
+          <li><strong>Free Broth Refills:</strong> Enjoy our clear Hanwoo beef broth to the last drop.</li>
+          <li><strong>English Menu Available:</strong> Friendly staff ready to welcome international guests.</li>
+          <li><strong>2nd-Floor Waiting Lounge:</strong> Air-conditioned mini-museum of vintage Gunsan items.</li>
+          <li><strong>Prime Location:</strong> Directly across from Chowon Photo Studio.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">차림표 &middot; Menu</p>
+        <h2>Simple, Specialized &amp; Fresh</h2>
+        <p>Prices listed in Korean Won (₩) directly from our restaurant menu board.</p>
+      </div>
+
+      <div class="menu-filters" id="menuFilters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="soups">Soups &amp; Stews</button>
+        <button class="filter-btn" data-category="weekday">Weekday Specials</button>
+        <button class="filter-btn" data-category="yukhoe">Beef Tartare</button>
+        <button class="filter-btn" data-category="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Soups & Stews -->
+        <article class="menu-item" data-category="soups">
+          <div class="menu-item-head">
+            <div>
+              <h3>Beef Radish Soup <span class="kr">한우무우국</span></h3>
+              <span class="badge">Signature</span>
+            </div>
+            <span class="price">₩11,000</span>
+          </div>
+          <p>Clear signature soup boiled with Hanwoo beef, sweet radish, and green onions. Mild and not spicy.</p>
+        </article>
+
+        <article class="menu-item" data-category="soups">
+          <div class="menu-item-head">
+            <div>
+              <h3>Kimchi Stew <span class="kr">김치찌개</span></h3>
+            </div>
+            <span class="price">₩10,000</span>
+          </div>
+          <p>Hearty stew boiled with pork, aged kimchi, bean sprouts, and green onions. Hot and spicy.</p>
+        </article>
+
+        <article class="menu-item" data-category="soups">
+          <div class="menu-item-head">
+            <div>
+              <h3>Chicken Soup <span class="kr">닭국</span></h3>
+            </div>
+            <span class="price">₩9,000</span>
+          </div>
+          <p>Rich chicken soup with powdered perilla seeds and green onions. Mild option available without red pepper paste.</p>
+        </article>
+
+        <article class="menu-item" data-category="soups">
+          <div class="menu-item-head">
+            <div>
+              <h3>Bean Sprouts Soup <span class="kr">콩나물국</span></h3>
+            </div>
+            <span class="price">₩7,000</span>
+          </div>
+          <p>Refreshing soup with bean sprouts, egg, green onions, and perilla seed powder. Mild option available.</p>
+        </article>
+
+        <article class="menu-item" data-category="soups">
+          <div class="menu-item-head">
+            <div>
+              <h3>Steamed White Rice <span class="kr">공깃밥</span></h3>
+            </div>
+            <span class="price">₩1,000</span>
+          </div>
+          <p>Freshly cooked bowl of Korean white rice to pair with any soup or stew.</p>
+        </article>
+
+        <!-- Weekday Specials -->
+        <article class="menu-item" data-category="weekday">
+          <div class="menu-item-head">
+            <div>
+              <h3>Yukhoe Bibimbap <span class="kr">한우육회비빔밥</span></h3>
+              <span class="badge weekday">Weekdays 12PM+</span>
+            </div>
+            <span class="price">₩12,000</span>
+          </div>
+          <p>Traditional mixed rice with vegetables, fresh Hanwoo raw beef tartare, and red pepper paste. Served until sold out.</p>
+        </article>
+
+        <article class="menu-item" data-category="weekday">
+          <div class="menu-item-head">
+            <div>
+              <h3>Bibimbap <span class="kr">비빔밥</span></h3>
+              <span class="badge weekday">Weekdays 12PM+</span>
+            </div>
+            <span class="price">₩10,000</span>
+          </div>
+          <p>Classic Korean rice bowl topped with seasoned vegetables, fried egg, and spicy red pepper paste.</p>
+        </article>
+
+        <!-- Beef Tartare -->
+        <article class="menu-item" data-category="yukhoe">
+          <div class="menu-item-head">
+            <div>
+              <h3>Yukhoe Plate (180g) <span class="kr">육회 한접시</span></h3>
+            </div>
+            <span class="price">₩15,000</span>
+          </div>
+          <p>Freshly seasoned Korean raw beef tartare served as a sharing plate.</p>
+        </article>
+
+        <article class="menu-item" data-category="yukhoe">
+          <div class="menu-item-head">
+            <div>
+              <h3>Extra Yukhoe (100g) <span class="kr">육회 추가</span></h3>
+            </div>
+            <span class="price">₩9,000</span>
+          </div>
+          <p>Additional 100g serving of fresh Hanwoo beef tartare.</p>
+        </article>
+
+        <article class="menu-item" data-category="yukhoe">
+          <div class="menu-item-head">
+            <div>
+              <h3>Extra Yukhoe (50g) <span class="kr">육회 추가</span></h3>
+            </div>
+            <span class="price">₩5,000</span>
+          </div>
+          <p>Additional 50g serving of fresh Hanwoo beef tartare.</p>
+        </article>
+
+        <!-- Drinks -->
+        <article class="menu-item" data-category="drinks">
+          <div class="menu-item-head">
+            <div>
+              <h3>Soju <span class="kr">소주</span></h3>
+            </div>
+            <span class="price">₩4,000</span>
+          </div>
+          <p>Classic Korean distilled spirit served chilled.</p>
+        </article>
+
+        <article class="menu-item" data-category="drinks">
+          <div class="menu-item-head">
+            <div>
+              <h3>Beer <span class="kr">맥주</span></h3>
+            </div>
+            <span class="price">₩4,000</span>
+          </div>
+          <p>Crisp Korean lager, great on its own or as somaek.</p>
+        </article>
+
+        <article class="menu-item" data-category="drinks">
+          <div class="menu-item-head">
+            <div>
+              <h3>Moju <span class="kr">모주</span></h3>
+            </div>
+            <span class="price">₩1,000</span>
+          </div>
+          <p>Traditional sweet, spiced low-alcohol Jeonbuk rice wine.</p>
+        </article>
+
+        <article class="menu-item" data-category="drinks">
+          <div class="menu-item-head">
+            <div>
+              <h3>Soft Drinks <span class="kr">음료</span></h3>
+            </div>
+            <span class="price">₩1,000</span>
+          </div>
+          <p>Chilled Coke or Sprite.</p>
+        </article>
+
+        <!-- Unavailable note -->
+        <article class="menu-item sold-out" data-category="soups">
+          <div class="menu-item-head">
+            <div>
+              <h3>Dried Radish Greens Soup <span class="kr">시래기국</span></h3>
+              <span class="badge soldout-badge">Sold Out / Off Menu</span>
+            </div>
+            <span class="price">₩7,000</span>
+          </div>
+          <p>Currently marked out on our menu board.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Guest Reviews</p>
+        <h2>Loved by Locals &amp; Travelers</h2>
+        <p>Top 5-star reviews selected from our 3,476+ Google reviews (4.0&#9733; overall).</p>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="quote">"The food was amazing, cheap, and plentiful, and the setting inside felt like I had been transported back in time. I got the classic beef and radish soup, but I want to go back to try all the others."</p>
+          <p class="author">&mdash; Nicholas Judson <span>Local Guide</span></p>
+        </article>
+
+        <article class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="quote">"The soup was just like from my childhood. If you like Korean style soup, this is the real one. Waiting could be done at the 2nd floor air-conditioned rest area, a little museum full of items from old days."</p>
+          <p class="author">&mdash; Shaun Kim <span>Local Guide</span></p>
+        </article>
+
+        <article class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="quote">"Ordered 2 beef radish soup and kimchi jjigae. Tasted like omma home freshly made cooking. The bean sprout banchan was so fresh. Staff are young and friendly!"</p>
+          <p class="author">&mdash; Jean Y <span>Local Guide</span></p>
+        </article>
+
+        <article class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="quote">"Attentive staff and English menu available. We ordered the beef radish soup with rice—put the rice into the soup, mix and enjoy!"</p>
+          <p class="author">&mdash; Jason L <span>Local Guide</span></p>
+        </article>
+
+        <article class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="quote">"All foods were like mum made and we loved it. I waited while taking a picture in front of the photo studio from the movie Christmas in August."</p>
+          <p class="author">&mdash; J Nam <span>Local Guide</span></p>
+        </article>
+
+        <article class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="quote">"Beef Radish Soup — Best brekkie ever!"</p>
+          <p class="author">&mdash; SOOHYUN KIM <span>Local Guide</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section details-section" id="details">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Good to Know</p>
+        <h2>Service, Payments &amp; Amenities</h2>
+        <p>Everything to help you plan a smooth visit to Hanilok.</p>
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-card">
+          <h3>Service Options</h3>
+          <ul class="detail-list">
+            <li class="yes">Dine-in</li>
+            <li class="yes">Takeout</li>
+            <li class="no">Delivery not available</li>
+          </ul>
+        </div>
+
+        <div class="detail-card">
+          <h3>Dining &amp; Popular For</h3>
+          <ul class="detail-list">
+            <li class="yes">Breakfast, Lunch &amp; Dinner</li>
+            <li class="yes">Table service</li>
+            <li class="yes">Solo dining</li>
+          </ul>
+        </div>
+
+        <div class="detail-card">
+          <h3>Offerings &amp; Amenities</h3>
+          <ul class="detail-list">
+            <li class="yes">Alcohol &amp; Beer</li>
+            <li class="yes">Quick bite</li>
+            <li class="yes">Restroom available</li>
+          </ul>
+        </div>
+
+        <div class="detail-card">
+          <h3>Atmosphere &amp; Crowd</h3>
+          <ul class="detail-list">
+            <li class="yes">Casual</li>
+            <li class="yes">Groups &amp; Tourists</li>
+            <li class="yes">Usually a wait</li>
+          </ul>
+        </div>
+
+        <div class="detail-card">
+          <h3>Payments</h3>
+          <ul class="detail-list">
+            <li class="yes">Credit cards</li>
+            <li class="yes">Debit cards</li>
+            <li class="yes">NFC mobile payments</li>
+          </ul>
+        </div>
+
+        <div class="detail-card">
+          <h3>Parking &amp; Accessibility</h3>
+          <ul class="detail-list">
+            <li class="yes">Free parking lot</li>
+            <li class="yes">Free street parking</li>
+            <li class="yes">Usually somewhat difficult to find a space</li>
+            <li class="no">No wheelchair accessible seating</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section visit-section" id="visit">
+    <div class="container visit-grid">
+      <div class="visit-info">
+        <p class="section-tag">Visit Us</p>
+        <h2>Find Hanilok in Gunsan</h2>
+        <div class="info-list">
+          <div class="info-row">
+            <strong>Address</strong>
+            <p>63 Guyeong 3-gil, Gunsan-si, Jeonbuk State, South Korea</p>
+          </div>
+          <div class="info-row">
+            <strong>Opening Hours</strong>
+            <p>Daily: 6:00 AM – 9:30 PM</p>
+          </div>
+          <div class="info-row">
+            <strong>Contact</strong>
+            <p><a href="tel:+82634465491">+82 63-446-5491</a></p>
+          </div>
+          <div class="info-row">
+            <strong>Average Price</strong>
+            <p>₩10,000–20,000 per person</p>
+          </div>
+          <div class="info-row">
+            <strong>Landmark</strong>
+            <p>Directly across from Chowon Photo Studio (초원사진관)</p>
+          </div>
+        </div>
+        <div class="visit-actions">
+          <a class="btn btn-primary" href="https://maps.google.com/?q=63+Guyeong+3-gil,+Gunsan-si,+Jeonbuk+State,+South+Korea" target="_blank" rel="noopener">Open in Google Maps</a>
+          <button class="btn btn-outline dark-outline" id="copyAddressBtn">Copy Address</button>
+        </div>
+        <p class="copy-toast" id="copyToast" aria-live="polite"></p>
+      </div>
+
+      <div class="map-frame">
+        <iframe
+          title="Hanilok Restaurant Location Map"
+          src="https://maps.google.com/maps?q=63+Guyeong+3-gil,+Gunsan-si,+Jeonbuk+State,+South+Korea&t=&z=16&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>한일옥 (Hanilok)</strong> &middot; 63 Guyeong 3-gil, Gunsan-si, Jeonbuk State, South Korea</p>
+      <p>&copy; <span id="year"></span> Hanilok Restaurant. Open 6:00 AM – 9:30 PM.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
