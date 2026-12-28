@@ -78,175 +78,360 @@
       <div class="section-header">
         <p class="section-tag">차림표 &middot; Menu</p>
         <h2>Simple, Specialized &amp; Fresh</h2>
-        <p>Prices listed in Korean Won (₩) directly from our restaurant menu board.</p>
+        <p>Full menu categories and prices in Korean Won (₩). Drop photos into the <code>images/</code> folder to replace placeholders.</p>
       </div>
 
       <div class="menu-filters" id="menuFilters">
         <button class="filter-btn active" data-category="all">All</button>
-        <button class="filter-btn" data-category="soups">Soups &amp; Stews</button>
-        <button class="filter-btn" data-category="weekday">Weekday Specials</button>
-        <button class="filter-btn" data-category="yukhoe">Beef Tartare</button>
-        <button class="filter-btn" data-category="drinks">Drinks</button>
+        <button class="filter-btn" data-category="weekday">평일메뉴 (Weekday)</button>
+        <button class="filter-btn" data-category="drinks">주류 (Drinks)</button>
+        <button class="filter-btn" data-category="yukhoe-plate">육회한접시 (Plate)</button>
+        <button class="filter-btn" data-category="yukhoe-add">육회추가 (Add-on)</button>
+        <button class="filter-btn" data-category="hankim">한김닭콩공 평일</button>
+        <button class="filter-btn" data-category="hanki">한끼밥상 (Meals)</button>
       </div>
 
       <div class="menu-grid" id="menuGrid">
-        <!-- Soups & Stews -->
-        <article class="menu-item" data-category="soups">
-          <div class="menu-item-head">
-            <div>
-              <h3>Beef Radish Soup <span class="kr">한우무우국</span></h3>
-              <span class="badge">Signature</span>
-            </div>
-            <span class="price">₩11,000</span>
-          </div>
-          <p>Clear signature soup boiled with Hanwoo beef, sweet radish, and green onions. Mild and not spicy.</p>
-        </article>
-
-        <article class="menu-item" data-category="soups">
-          <div class="menu-item-head">
-            <div>
-              <h3>Kimchi Stew <span class="kr">김치찌개</span></h3>
-            </div>
-            <span class="price">₩10,000</span>
-          </div>
-          <p>Hearty stew boiled with pork, aged kimchi, bean sprouts, and green onions. Hot and spicy.</p>
-        </article>
-
-        <article class="menu-item" data-category="soups">
-          <div class="menu-item-head">
-            <div>
-              <h3>Chicken Soup <span class="kr">닭국</span></h3>
-            </div>
-            <span class="price">₩9,000</span>
-          </div>
-          <p>Rich chicken soup with powdered perilla seeds and green onions. Mild option available without red pepper paste.</p>
-        </article>
-
-        <article class="menu-item" data-category="soups">
-          <div class="menu-item-head">
-            <div>
-              <h3>Bean Sprouts Soup <span class="kr">콩나물국</span></h3>
-            </div>
-            <span class="price">₩7,000</span>
-          </div>
-          <p>Refreshing soup with bean sprouts, egg, green onions, and perilla seed powder. Mild option available.</p>
-        </article>
-
-        <article class="menu-item" data-category="soups">
-          <div class="menu-item-head">
-            <div>
-              <h3>Steamed White Rice <span class="kr">공깃밥</span></h3>
-            </div>
-            <span class="price">₩1,000</span>
-          </div>
-          <p>Freshly cooked bowl of Korean white rice to pair with any soup or stew.</p>
-        </article>
-
-        <!-- Weekday Specials -->
+        <!-- 평일메뉴 (Weekday Menu) -->
         <article class="menu-item" data-category="weekday">
-          <div class="menu-item-head">
-            <div>
-              <h3>Yukhoe Bibimbap <span class="kr">한우육회비빔밥</span></h3>
-              <span class="badge weekday">Weekdays 12PM+</span>
-            </div>
-            <span class="price">₩12,000</span>
+          <div class="menu-thumb" data-label="비빔밥">
+            <img src="images/bibimbap.jpg" alt="Bibimbap" loading="lazy" onerror="this.remove()" />
           </div>
-          <p>Traditional mixed rice with vegetables, fresh Hanwoo raw beef tartare, and red pepper paste. Served until sold out.</p>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Bibimbap <span class="kr">비빔밥</span></h3><span class="badge weekday">평일메뉴</span></div>
+              <span class="price">₩20,000</span>
+            </div>
+          </div>
         </article>
 
         <article class="menu-item" data-category="weekday">
-          <div class="menu-item-head">
-            <div>
-              <h3>Bibimbap <span class="kr">비빔밥</span></h3>
-              <span class="badge weekday">Weekdays 12PM+</span>
-            </div>
-            <span class="price">₩10,000</span>
+          <div class="menu-thumb" data-label="육회비빔밥">
+            <img src="images/hanwoo-yukhoe-bibimbap.jpg" alt="Hanwoo Yukhoe Bibimbap" loading="lazy" onerror="this.remove()" />
           </div>
-          <p>Classic Korean rice bowl topped with seasoned vegetables, fried egg, and spicy red pepper paste.</p>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Hanwoo Yukhoe Bibimbap <span class="kr">한우육회비빔밥</span></h3><span class="badge weekday">평일메뉴</span></div>
+              <span class="price">₩21,000</span>
+            </div>
+          </div>
         </article>
 
-        <!-- Beef Tartare -->
-        <article class="menu-item" data-category="yukhoe">
-          <div class="menu-item-head">
-            <div>
-              <h3>Yukhoe Plate (180g) <span class="kr">육회 한접시</span></h3>
-            </div>
-            <span class="price">₩15,000</span>
+        <article class="menu-item" data-category="weekday">
+          <div class="menu-thumb" data-label="나물국">
+            <img src="images/namulguk.jpg" alt="Namulguk" loading="lazy" onerror="this.remove()" />
           </div>
-          <p>Freshly seasoned Korean raw beef tartare served as a sharing plate.</p>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Namulguk <span class="kr">나물국</span></h3><span class="badge weekday">평일메뉴</span></div>
+              <span class="price">₩7,000</span>
+            </div>
+          </div>
         </article>
 
-        <article class="menu-item" data-category="yukhoe">
-          <div class="menu-item-head">
-            <div>
-              <h3>Extra Yukhoe (100g) <span class="kr">육회 추가</span></h3>
-            </div>
-            <span class="price">₩9,000</span>
+        <article class="menu-item" data-category="weekday">
+          <div class="menu-thumb" data-label="물냉면">
+            <img src="images/mul-naengmyeon.jpg" alt="Mul-naengmyeon" loading="lazy" onerror="this.remove()" />
           </div>
-          <p>Additional 100g serving of fresh Hanwoo beef tartare.</p>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Cold Noodles <span class="kr">물냉면</span></h3><span class="badge weekday">평일메뉴</span></div>
+              <span class="price">₩8,000</span>
+            </div>
+          </div>
         </article>
 
-        <article class="menu-item" data-category="yukhoe">
-          <div class="menu-item-head">
-            <div>
-              <h3>Extra Yukhoe (50g) <span class="kr">육회 추가</span></h3>
-            </div>
-            <span class="price">₩5,000</span>
+        <article class="menu-item" data-category="weekday">
+          <div class="menu-thumb" data-label="치찌개">
+            <img src="images/chijjigae.jpg" alt="Chijjigae" loading="lazy" onerror="this.remove()" />
           </div>
-          <p>Additional 50g serving of fresh Hanwoo beef tartare.</p>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Chijjigae <span class="kr">치찌개</span></h3><span class="badge weekday">평일메뉴</span></div>
+              <span class="price">₩6,000</span>
+            </div>
+          </div>
         </article>
 
-        <!-- Drinks -->
+        <article class="menu-item" data-category="weekday">
+          <div class="menu-thumb" data-label="개국밥">
+            <img src="images/gaegukbap.jpg" alt="Gaegukbap" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Gaegukbap <span class="kr">개국밥</span></h3><span class="badge weekday">평일메뉴</span></div>
+              <span class="price">₩9,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="weekday">
+          <div class="menu-thumb" data-label="육회">
+            <img src="images/yukhoe.jpg" alt="Yukhoe" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Yukhoe <span class="kr">육회</span></h3><span class="badge weekday">평일메뉴</span></div>
+              <span class="price">₩9,000</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 주류 (Drinks) -->
         <article class="menu-item" data-category="drinks">
-          <div class="menu-item-head">
-            <div>
-              <h3>Soju <span class="kr">소주</span></h3>
-            </div>
-            <span class="price">₩4,000</span>
+          <div class="menu-thumb" data-label="소주">
+            <img src="images/soju.jpg" alt="Soju" loading="lazy" onerror="this.remove()" />
           </div>
-          <p>Classic Korean distilled spirit served chilled.</p>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Soju <span class="kr">소주</span></h3><span class="badge">주류</span></div>
+              <span class="price">₩4,000</span>
+            </div>
+          </div>
         </article>
 
         <article class="menu-item" data-category="drinks">
-          <div class="menu-item-head">
-            <div>
-              <h3>Beer <span class="kr">맥주</span></h3>
-            </div>
-            <span class="price">₩4,000</span>
+          <div class="menu-thumb" data-label="맥주">
+            <img src="images/beer.jpg" alt="Beer" loading="lazy" onerror="this.remove()" />
           </div>
-          <p>Crisp Korean lager, great on its own or as somaek.</p>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Beer <span class="kr">맥주</span></h3><span class="badge">주류</span></div>
+              <span class="price">₩4,000</span>
+            </div>
+          </div>
         </article>
 
         <article class="menu-item" data-category="drinks">
-          <div class="menu-item-head">
-            <div>
-              <h3>Moju <span class="kr">모주</span></h3>
-            </div>
-            <span class="price">₩1,000</span>
+          <div class="menu-thumb" data-label="막걸리">
+            <img src="images/makgeolli.jpg" alt="Makgeolli" loading="lazy" onerror="this.remove()" />
           </div>
-          <p>Traditional sweet, spiced low-alcohol Jeonbuk rice wine.</p>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Makgeolli <span class="kr">막걸리</span></h3><span class="badge">주류</span></div>
+              <span class="price">₩4,000</span>
+            </div>
+          </div>
         </article>
 
-        <article class="menu-item" data-category="drinks">
-          <div class="menu-item-head">
-            <div>
-              <h3>Soft Drinks <span class="kr">음료</span></h3>
-            </div>
-            <span class="price">₩1,000</span>
+        <!-- 육회한접시 / 육회한정시 -->
+        <article class="menu-item" data-category="yukhoe-plate">
+          <div class="menu-thumb" data-label="육회 180g">
+            <img src="images/yukhoe-plate-180g.jpg" alt="Yukhoe Plate 180g" loading="lazy" onerror="this.remove()" />
           </div>
-          <p>Chilled Coke or Sprite.</p>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Yukhoe Plate (180g) <span class="kr">육회한접시</span></h3><span class="badge">육회한접시</span></div>
+              <span class="price">₩45,000</span>
+            </div>
+          </div>
         </article>
 
-        <!-- Unavailable note -->
-        <article class="menu-item sold-out" data-category="soups">
-          <div class="menu-item-head">
-            <div>
-              <h3>Dried Radish Greens Soup <span class="kr">시래기국</span></h3>
-              <span class="badge soldout-badge">Sold Out / Off Menu</span>
-            </div>
-            <span class="price">₩7,000</span>
+        <article class="menu-item" data-category="yukhoe-plate">
+          <div class="menu-thumb" data-label="육회 180g">
+            <img src="images/yukhoe-limited-180g.jpg" alt="Yukhoe 180g" loading="lazy" onerror="this.remove()" />
           </div>
-          <p>Currently marked out on our menu board.</p>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Yukhoe (180g) <span class="kr">육회한정시</span></h3><span class="badge">육회한정시</span></div>
+              <span class="price">Ask staff</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 육회추가 (Add-ons) -->
+        <article class="menu-item" data-category="yukhoe-add">
+          <div class="menu-thumb" data-label="+50g">
+            <img src="images/yukhoe-50g.jpg" alt="Extra Yukhoe 50g" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Extra Yukhoe (50g) <span class="kr">육회추가</span></h3><span class="badge">육회추가</span></div>
+              <span class="price">₩5,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="yukhoe-add">
+          <div class="menu-thumb" data-label="+100g">
+            <img src="images/yukhoe-100g.jpg" alt="Extra Yukhoe 100g" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Extra Yukhoe (100g) <span class="kr">육회추가</span></h3><span class="badge">육회추가</span></div>
+              <span class="price">₩9,000</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 한김닭콩공 평일에뉴 -->
+        <article class="menu-item" data-category="hankim">
+          <div class="menu-thumb" data-label="육회비빔밥">
+            <img src="images/hankim-yukhoe-bibimbap.jpg" alt="Hanwoo Yukhoe Bibimbap" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Hanwoo Yukhoe Bibimbap <span class="kr">한우육회비빔밥</span></h3><span class="badge weekday">한김닭콩공</span></div>
+              <span class="price">₩10,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hankim">
+          <div class="menu-thumb" data-label="비빔밥">
+            <img src="images/hankim-bibimbap.jpg" alt="Bibimbap" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Bibimbap <span class="kr">비빔밥</span></h3><span class="badge weekday">한김닭콩공</span></div>
+              <span class="price">₩6,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hankim">
+          <div class="menu-thumb" data-label="한우무우국">
+            <img src="images/hanwoo-muguk.jpg" alt="Hanwoo Beef Radish Soup" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Hanwoo Beef Radish Soup <span class="kr">한우무우국</span></h3><span class="badge weekday">Signature</span></div>
+              <span class="price">₩7,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hankim">
+          <div class="menu-thumb" data-label="개국국밥">
+            <img src="images/gaeguk-gukbap.jpg" alt="Gaeguk Gukbap" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Gaeguk Gukbap <span class="kr">개국국밥</span></h3><span class="badge weekday">한김닭콩공</span></div>
+              <span class="price">₩6,000</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 한끼밥상 -->
+        <article class="menu-item" data-category="hanki">
+          <div class="menu-thumb" data-label="육회비빔밥">
+            <img src="images/hanki-yukhoe-bibimbap.jpg" alt="Yukhoe Bibimbap" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Yukhoe Bibimbap <span class="kr">육회비빔밥</span></h3><span class="badge">한끼밥상</span></div>
+              <span class="price">₩12,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hanki">
+          <div class="menu-thumb" data-label="육회물회">
+            <img src="images/yukhoe-mulhoe.jpg" alt="Yukhoe Mulhoe" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Yukhoe Mulhoe <span class="kr">육회물회</span></h3><span class="badge">한끼밥상</span></div>
+              <span class="price">₩12,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hanki">
+          <div class="menu-thumb" data-label="육회비빔밥">
+            <img src="images/hanki-yukhoe-bibimbap-140g.jpg" alt="Yukhoe Bibimbap 140g" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Yukhoe Bibimbap (140g) <span class="kr">육회비빔밥</span></h3><span class="badge">한끼밥상</span></div>
+              <span class="price">₩6,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hanki">
+          <div class="menu-thumb" data-label="한우육회">
+            <img src="images/hanki-hanwoo-yukhoe.jpg" alt="Hanwoo Yukhoe" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Hanwoo Yukhoe <span class="kr">한우육회</span></h3><span class="badge">한끼밥상</span></div>
+              <span class="price">₩6,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hanki">
+          <div class="menu-thumb" data-label="육회물회">
+            <img src="images/hanki-yukhoe-mulhoe-small.jpg" alt="Yukhoe Mulhoe" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Yukhoe Mulhoe <span class="kr">육회물회</span></h3><span class="badge">한끼밥상</span></div>
+              <span class="price">₩6,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hanki">
+          <div class="menu-thumb" data-label="갈비탕">
+            <img src="images/galbitang.jpg" alt="Galbitang" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Galbitang <span class="kr">갈비탕</span></h3><span class="badge">한끼밥상</span></div>
+              <span class="price">₩9,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hanki">
+          <div class="menu-thumb" data-label="국밥">
+            <img src="images/gukbap.jpg" alt="Gukbap" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Gukbap <span class="kr">국밥</span></h3><span class="badge">한끼밥상</span></div>
+              <span class="price">₩7,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hanki">
+          <div class="menu-thumb" data-label="물냉면">
+            <img src="images/hanki-mul-naengmyeon.jpg" alt="Mul-naengmyeon" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Mul-naengmyeon <span class="kr">물냉면</span></h3><span class="badge">한끼밥상</span></div>
+              <span class="price">₩7,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hanki">
+          <div class="menu-thumb" data-label="비빔냉면">
+            <img src="images/bibim-naengmyeon.jpg" alt="Bibim-naengmyeon" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Bibim-naengmyeon <span class="kr">비빔냉면</span></h3><span class="badge">한끼밥상</span></div>
+              <span class="price">₩7,000</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-category="hanki">
+          <div class="menu-thumb" data-label="육개장">
+            <img src="images/yukgaejang.jpg" alt="Yukgaejang" loading="lazy" onerror="this.remove()" />
+          </div>
+          <div class="menu-body">
+            <div class="menu-item-head">
+              <div><h3>Yukgaejang <span class="kr">육개장</span></h3><span class="badge">한끼밥상</span></div>
+              <span class="price">₩7,000</span>
+            </div>
+          </div>
         </article>
       </div>
     </div>

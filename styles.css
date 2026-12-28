@@ -613,3 +613,46 @@ h1, h2, h3, .brand-kr {
     display: block;
   }
 }
+
+/* Menu Card Pictures */
+.menu-item {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-thumb {
+  position: relative;
+  height: 170px;
+  background: linear-gradient(135deg, #2e241d 0%, #5a3326 60%, #8c5a2b 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-thumb::before {
+  content: attr(data-label);
+  font-family: "Noto Serif KR", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: rgba(255, 248, 236, 0.9);
+  letter-spacing: 0.06em;
+}
+
+.menu-thumb img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.menu-body {
+  padding: 18px 20px 20px;
+}
+
+.menu-body .menu-item-head {
+  margin-bottom: 0;
+}
